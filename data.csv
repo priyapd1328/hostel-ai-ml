@@ -1,0 +1,9 @@
+text,category,urgency
+Water leaking in bathroom,Plumbing,High
+Tap broken near sink,Plumbing,Medium
+Fan not working,Electrical,Medium
+Power socket damaged,Electrical,High
+Room not cleaned,Cleanliness,Low
+Washroom dirty,Cleanliness,High
+Garbage not cleared,Cleanliness,Medium
+Light not working,Electrical,Low
